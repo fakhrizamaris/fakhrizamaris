@@ -1,30 +1,32 @@
-# 💫 About Me:
-I am a student of Informatics Engineering at the University of North Sumatra.<br>I entered this major because I want to be a Data Analyst, Web Developer, and Machine Learning Engineer.
+![Fakhri Djamaris | iOS development, machine learning and backend | Academy alumnus, 2026](assets/profile-cover.png)
 
-# 💻 Tech Stack:
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+**Profile**　 · 　[Projects](PROJECTS.md)　 · 　[Background](BACKGROUND.md)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fakhrizamaris/fakhrizamaris/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fakhrizamaris/fakhrizamaris/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/fakhrizamaris/fakhrizamaris/output/github-snake.svg" />
-</picture>
+[Portfolio](https://fakhridjamaris.my.id/) · [LinkedIn](https://linkedin.com/in/fakhri-djamaris)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=fakhrizamaris&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=fakhrizamaris&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=fakhrizamaris&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=fakhrizamaris&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![Project cards for Fruch, Nazeit and Opening Chess](assets/project-cards.png)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- **[Fruch](PROJECTS.md#fruch)** · I led a team of six and built models that identify fruit and estimate ripeness. [App Store](https://apps.apple.com/app/fruch/id6833417981)
+- **[Nazeit](PROJECTS.md#nazeit)** · I built an iOS app that plans sleep around flight schedules. [Source code](https://github.com/fakhrizamaris/NaZeit)
+- **[Opening Chess](PROJECTS.md#opening-chess)** · I built a chess opening recommendation API and deployed it to Cloud Run.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=fakhrizamaris&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Skills
+
+| Area | Tools |
+| :--- | :--- |
+| **iOS** | `SwiftUI` `Combine` `ARKit` |
+| **Machine learning** | `Python` `TensorFlow` `IndoBERT` |
+| **Backend** | `FastAPI` `Laravel` `SQL` `Cloud Run` |
+
+## Experience and education
+
+- **Freelance** · Web development, database migrations and ML deployment
+- **LLDIKTI Region I** · Intern, Institutional Division · 2024
+- **Apple Developer Academy @ Infinite Learning** · Alumnus · 2026
+- **University of North Sumatra** · D3 in Informatics Engineering · 2025
 
 ---
-[![](https://visitcount.itsvg.in/api?id=fakhrizamaris&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+1 / 3 · [Next →](PROJECTS.md)
